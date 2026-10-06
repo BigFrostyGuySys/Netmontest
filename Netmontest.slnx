@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Netmontest.vcxproj" Id="69013051-1cfd-479b-a169-9337aae0d469" />
+</Solution>
